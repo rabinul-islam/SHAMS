@@ -1,5 +1,5 @@
 # Instructions
-For each folder, install NPM packages using: npm install
+For each folder, install NPM packages using: npm install  
 Before running the projects, install the database found in /backend/sql/shams_full_setup.sql
 
 Modify the MySQL password in the file: /backend/.env
